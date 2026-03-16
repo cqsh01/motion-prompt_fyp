@@ -1,0 +1,13 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# OS-specific
+.DS_Store
+
+# Output files
+*.jpg
+*.png
+*.json
+*.mp4
